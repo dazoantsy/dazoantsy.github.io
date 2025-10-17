@@ -1,1 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting…</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Fallback sans JS (redirige sans le hash, au cas où) -->
+  <meta http-equiv="refresh"
+        content="0; url=https://dazoantsy.github.io/wdd330-final-event-planner/auth.html">
+  <script>
+    // Redirection JS : conserve intégralement le hash (#access_token=...&type=...)
+    (function () {
+      var target = "https://dazoantsy.github.io/wdd330-final-event-planner/auth.html";
+      var hash = window.location.hash || "";
+      // On colle le hash tel quel, Supabase en a besoin pour compléter la session
+      window.location.replace(target + hash);
+    }());
+  </script>
+  <style>body{font:16px system-ui; padding:2rem} a{color:#2563eb}</style>
+</head>
+<body>
+  <h1>Redirecting…</h1>
+  <p>If this page does not redirect automatically, click
+    <a id="link" href="https://dazoantsy.github.io/wdd330-final-event-planner/auth.html">here</a>.
+  </p>
+  <script>document.getElementById('link').href += (window.location.hash||'');</script>
+</body>
+</html>
 
